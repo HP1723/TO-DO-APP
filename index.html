@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus To-Do</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1152d4",
+              "primary-hover": "#0d44b3",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "card-dark": "#151c2b",
+              "divider": "#232f48",
+              "text-main": "#ffffff",
+              "text-secondary": "#92a4c9",
+              "text-muted": "#586b8f",
+              "input-bg": "#111722",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            backgroundImage: {
+              'checkbox-tick': "url('https://lh3.googleusercontent.com/aida-public/AB6AXuARYr5teGvr8Uvukag6FoNKaLMJq0dN_9L-0OLSXzDFUNdVpUbwkDGmPYzAZcdvX5pq6DkrCQR8LEliCXLfhxDIC972rlFzalJznetzgUcIOV7w9cnYG1IVutUshktzJUqAIrs7D43wYOa4REK3JEDPxzuP-St8Cjo-X9byx1FsGGEMnIRxC57DcgGEUuqpkSGFwe7SxeSEwizSaXXj7M_3OrqbC17fAup1fbWB9e1GkXylmA0bTi0cyDTIRJkusN2u5FGoPFjNN4A')"
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+        background-color: #05080f; /* Darker outer bg for desktop contrast */
+      }
+      /* Custom Scrollbar for the list */
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+      
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+
+      /* Custom Checkbox Logic to match reference exactly */
+      .custom-checkbox {
+        appearance: none;
+        -webkit-appearance: none;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+      }
+      .custom-checkbox:checked {
+        background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuARYr5teGvr8Uvukag6FoNKaLMJq0dN_9L-0OLSXzDFUNdVpUbwkDGmPYzAZcdvX5pq6DkrCQR8LEliCXLfhxDIC972rlFzalJznetzgUcIOV7w9cnYG1IVutUshktzJUqAIrs7D43wYOa4REK3JEDPxzuP-St8Cjo-X9byx1FsGGEMnIRxC57DcgGEUuqpkSGFwe7SxeSEwizSaXXj7M_3OrqbC17fAup1fbWB9e1GkXylmA0bTi0cyDTIRJkusN2u5FGoPFjNN4A');
+        border-color: transparent;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root" class="flex justify-center w-full min-h-screen"></div>
+  </body>
+</html>
